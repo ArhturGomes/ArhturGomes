@@ -34,7 +34,7 @@ Sou **estudante de Ciência da Computação** e estou iniciando minha jornada no
 
 <p align="left">
 
-<img src="https://skillicons.dev/icons?i=java,python,cs,cpp,javascript" />
+<img src="https://skillicons.dev/icons?i=java,python,cs,javascript" />
 
 </p>
 
