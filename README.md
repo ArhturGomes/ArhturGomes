@@ -50,7 +50,7 @@ Sou **estudante de Ciência da Computação** e estou iniciando minha jornada no
 
 <p align="left">
 
-<img src="https://skillicons.dev/icons?i=java,python,nodejs" />
+<img src="https://skillicons.dev/icons?i=java,python" />
 
 </p>
 
@@ -66,7 +66,7 @@ Sou **estudante de Ciência da Computação** e estou iniciando minha jornada no
 
 <p align="left">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
 
 </p>
 
