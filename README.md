@@ -8,7 +8,6 @@ Sou **estudante de Ciência da Computação** e estou iniciando minha jornada no
 * 🌱 Atualmente aprendendo e desenvolvendo minhas habilidades em programação
 * 💻 Explorando o mundo do Desenvolvimento Full Stack
 * 🐍 Estudando Python e outras linguagens de programação
-* 🤖 Interessado em Inteligência Artificial e Machine Learning
 * 📚 Acredito que cada projeto é uma oportunidade para aprender algo novo
 * 🚀 Criando meus primeiros projetos e colocando meus conhecimentos em prática
 * 🤝 Aberto a aprender, compartilhar conhecimento e colaborar com a comunidade
